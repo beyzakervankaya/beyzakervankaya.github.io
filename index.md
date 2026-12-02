@@ -17,12 +17,12 @@ This page collects the data structures and algorithms I implemented in **C++** i
 
 | Lab | Topic | What I built | Code |
 |:---:|-------|--------------|:----:|
-| 3 | Complexity Analysis | Measured O(n), O(n²), O(log n) algorithms | [view](https://github.com/beyza.kervankaya/beyza.kervankaya.github.io/tree/main/labs/lab03-complexity-analysis) |
-| 4 | Array List | A dynamic array list: insert, remove, search | [view](https://github.com/beyza.kervankaya/beyza.kervankaya.github.io/tree/main/labs/lab04-array-list) |
-| 5 | Linked List | Singly linked list: inserts, delete, deep copy | [view](https://github.com/beyza.kervankaya/beyza.kervankaya.github.io/tree/main/labs/lab05-linked-list) |
-| 7 | Stacks & Queues | Array and linked stacks, circular and linked queues, bracket checker | [view](https://github.com/beyza.kervankaya/beyza.kervankaya.github.io/tree/main/labs/lab07-stacks-queues) |
-| 8 | Searching & Hashing | Sequential, binary, interpolation search; hash tables | [view](https://github.com/beyza.kervankaya/beyza.kervankaya.github.io/tree/main/labs/lab08-searching-hashing) |
-| 9 | Sorting | Selection, insertion, merge and quick sort | [view](https://github.com/beyza.kervankaya/beyza.kervankaya.github.io/tree/main/labs/lab09-sorting) |
+| 3 | Complexity Analysis | Measured O(n), O(n²), O(log n) algorithms | [view](https://github.com/beyzakervankaya/beyzakervankaya.github.io/tree/main/labs/lab03-complexity-analysis) |
+| 4 | Array List | A dynamic array list: insert, remove, search | [view](https://github.com/beyzakervankaya/beyzakervankaya.github.io/tree/main/labs/lab04-array-list) |
+| 5 | Linked List | Singly linked list: inserts, delete, deep copy | [view](https://github.com/beyzakervankaya/beyzakervankaya.github.io/tree/main/labs/lab05-linked-list) |
+| 7 | Stacks & Queues | Array and linked stacks, circular and linked queues, bracket checker | [view](https://github.com/beyzakervankaya/beyzakervankaya.github.io/tree/main/labs/lab07-stacks-queues) |
+| 8 | Searching & Hashing | Sequential, binary, interpolation search; hash tables | [view](https://github.com/beyzakervankaya/beyzakervankaya.github.io/tree/main/labs/lab08-searching-hashing) |
+| 9 | Sorting | Selection, insertion, merge and quick sort | [view](https://github.com/beyzakervankaya/beyzakervankaya.github.io/tree/main/labs/lab09-sorting) |
 
 
 ---
